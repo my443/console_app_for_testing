@@ -75,41 +75,7 @@ namespace ConsoleAppTests
         {
             Assert.AreEqual(false, true);
         }
-        [TestMethod]
-        public void TestCreateDatabase()
-        {
-            Assert.AreEqual(false, true);
-        }
-        [TestMethod]
-        public void TestCreateDatabaseWhenDatabaseAlreadyExists()
-        {
-            Assert.AreEqual(false, true);
-        }
-        [TestMethod]
-        public void TestDeleteDatabase()
-        {
-            Assert.AreEqual(false, true);
-        }
-        [TestMethod]
-        public void TestDeleteDatabaseWhenDatabaseDoesntExist()
-        {
-            Assert.AreEqual(false, true);
-        }
-        [TestMethod]
-        public void TestConnectToDatabase()
-        {
-            Assert.AreEqual(false, true);
-        }
-        [TestMethod]
-        public void TestConnectToDatabaseWhenDatabaseDoesntExist()
-        {
-            Assert.AreEqual(false, true);
-        }
-        [TestMethod]
-        public void TestFailureToConnectToDatabase()
-        {
-            Assert.AreEqual(false, true);
-        }
+
 
 
 

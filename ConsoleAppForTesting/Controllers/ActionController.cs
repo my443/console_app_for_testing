@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ConsoleAppForTesting
+namespace ConsoleAppForTesting.Controllers
 {
     public class ActionController
     {

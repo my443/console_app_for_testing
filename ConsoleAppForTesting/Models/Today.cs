@@ -6,7 +6,11 @@ using System.Threading.Tasks;
 
 namespace ConsoleAppForTesting.Models
 {
-    internal class Action
+    public class Today
     {
+        public int Id { get; set; }
+        public DateOnly Date { get; set; }
+        public List<TodayAction> Actions { get; set; }
+
     }
 }

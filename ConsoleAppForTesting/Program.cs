@@ -1,10 +1,16 @@
-﻿namespace ConsoleAppForTesting
+﻿using ConsoleAppForTesting.Data;
+
+namespace ConsoleAppForTesting
 {
     class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            var dbPath = "c:\\temp\\myappdb.db";
+            using var db = new AppDbContext(dbPath);
+
+
+            Console.WriteLine("Execution complete!");
         }
     }
 }
